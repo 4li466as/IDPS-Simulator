@@ -54,7 +54,7 @@ You will need a C++ compiler (like `g++`) and `make` installed on your system.
 ### Installation & Build
 1. Clone the repository:
    ```bash
-   git clone https://github.com/your-username/IDPS-Simulator.git
+   git clone https://github.com/4li466as/IDPS-Simulator.git
    cd IDPS-Simulator
    ```
 2. Compile the project using the provided Makefile:
