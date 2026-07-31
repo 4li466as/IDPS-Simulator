@@ -1,0 +1,10 @@
+ALERT tcp 192.168.1.1 80 192.168.10.5 80 "Unauthorized access detected" SID:100001
+DROP udp 192.168.1.5 53 192.168.10.5 53 "DNS flooding attempt" SID:100002
+PASS icmp any any any any "Allow ICMP traffic" SID:100003
+ALERT tcp 192.168.2.1 22 192.168.20.5 22 "SSH brute force detected" SID:100004
+DROP udp 192.168.3.1 161 192.168.30.5 161 "SNMP flooding attack" SID:100005
+ALERT tcp 192.168.4.1 443 192.168.40.5 443 "HTTPS access detected" SID:100006
+PASS tcp any any any 443 "Allow HTTPS traffic" SID:100007
+PASS udp any 53 any 53 "Allow DNS queries" SID:100008
+PASS udp any any any any "Allow" SID:100009
+PASS tcp any any any any "Allow" SID:100010
